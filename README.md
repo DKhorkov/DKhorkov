@@ -1,15 +1,6 @@
 # 💫 About Me:
-Hello! 
-My name is Dmitry, and I am a backend developer specializing in Go and Python. 🛠
-
-In the past, I worked at one of the best game development companies in Russia, Saber Interactive. 
-Currently, I am an engineer at Avito. 🌏
-
-In my free time, I:
-- write articles on [Habr](https://habr.com/ru/users/serkhoder/) 📖
-- run my own [Telegram channel](https://t.me/KhoDStory) 📞
-- mentor a few friends 👮🏻‍♂️<
-- work on my own project in Go. 👨🏼‍💻
+SWE in Avito Tech.
+Creator of www.evolify.ru game.
 
 
 ## 🌐 Socials:
